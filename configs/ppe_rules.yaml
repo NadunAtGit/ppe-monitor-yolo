@@ -1,0 +1,20 @@
+class_ids:
+  person: 5
+  helmet: 0
+  no_helmet: 6
+  vest: 2
+  no_vest: 11
+
+conf:
+  person: 0.40
+  ppe: 0.35
+
+# where on the person box to look for each item (fraction of box height, from the top)
+regions:
+  head:  [0.00, 0.30]
+  torso: [0.20, 0.70]
+
+alert:
+  violation_seconds: 3.0     # must be missing this long before an alert
+  clear_seconds: 1.0         # must be worn this long before the alert clears
+  min_track_frames: 10       # ignore very short or flickering tracks
